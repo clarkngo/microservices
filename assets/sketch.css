@@ -1,0 +1,44 @@
+/* Hand-drawn (rough.js) styling shared by all pages */
+.sketch-figure {
+    margin: 1.5rem 0 2.5rem;
+    padding: 1rem;
+    background: #fffdf7;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .08);
+}
+.sketch-figure svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.sketch-figure figcaption {
+    margin-top: .5rem;
+    text-align: center;
+    color: #6c757d;
+    font-family: 'Caveat', cursive;
+    font-size: 1.35rem;
+}
+
+/* Index cards with a hand-drawn border */
+.card.sketchy {
+    position: relative;
+    border: 0;
+    background: #fffdf7;
+    transition: transform .15s ease;
+}
+.card.sketchy:hover { transform: rotate(-.6deg) translateY(-3px); }
+.card.sketchy .sketch-border {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+.card.sketchy .card-title { font-family: 'Caveat', cursive; font-size: 1.7rem; }
+
+.hero-scribble {
+    display: block;
+    width: min(400px, 80%);
+    height: 20px;
+    margin: -.25rem auto .75rem;
+}
