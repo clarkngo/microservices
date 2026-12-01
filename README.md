@@ -21,10 +21,23 @@ The guide is structured into the following sections, each in its own HTML file i
 
 Simply open the `index.html` file in your web browser to view the guide. From there, you can navigate to each section.
 
+## Hand-drawn Visuals
+
+The icons, card borders and concept diagrams are drawn at page load with [rough.js](https://roughjs.com/), which gives them a sketched, hand-drawn look. Each section page opens with a diagram of its topic (for example the circuit breaker states on the Resilience page, or the test pyramid on the Testing page).
+
+*   [assets/sketch.js](assets/sketch.js) holds all the drawing code: the index card icons (`ICONS`) and the section diagrams (`DIAGRAMS`).
+*   [assets/sketch.css](assets/sketch.css) styles the figures and sketchy cards. Labels use the [Caveat](https://fonts.google.com/specimen/Caveat) font.
+*   Pages only contain empty placeholders that the script fills in: `<svg data-icon="resilience">` for an icon, `<svg data-diagram="resilience" viewBox="0 0 760 320">` for a diagram.
+
+To add a diagram, write a function under `DIAGRAMS` in `sketch.js` with the page's key, then add a matching `<svg data-diagram="...">` to that page. After editing `sketch.js`, bump the `?v=` number in the script tags so browsers don't keep an old cached copy.
+
+rough.js, Bootstrap and Caveat load from CDNs, so the visuals need an internet connection.
+
 ## Technologies Used
 
 *   HTML
 *   Bootstrap 5
+*   rough.js (hand-drawn icons and diagrams)
 *   Java (for the code examples)
 *   Spring Framework (for the code examples)
 
