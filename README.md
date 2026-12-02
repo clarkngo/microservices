@@ -1,6 +1,6 @@
 # Java Microservices: A Comprehensive Guide
 
-This project is a single-page web application that provides a comprehensive guide to building microservices with Java and Spring. It covers a wide range of topics, from the basics of microservices to advanced patterns like service discovery, configuration management, and resilience.
+This project is a static website that provides a comprehensive guide to building microservices with Java and Spring. It covers a wide range of topics, from the basics of microservices to advanced patterns like service discovery, configuration management, and resilience.
 
 ## Content
 
@@ -19,7 +19,7 @@ The guide is structured into the following sections, each in its own HTML file i
 
 ## How to Use
 
-Simply open the `index.html` file in your web browser to view the guide. From there, you can navigate to each section.
+Simply open the `index.html` file in your web browser to view the guide. From there, you can open any section. Each section page has a **Sections** menu in the top bar and previous / next links at the bottom, so you can read the guide in order.
 
 ## Hand-drawn Visuals
 
@@ -41,4 +41,4 @@ rough.js, Bootstrap and Caveat load from CDNs, so the visuals need an internet c
 *   Java (for the code examples)
 *   Spring Framework (for the code examples)
 
-This project was generated and updated by Gemini.
+This project was first generated with Gemini; the hand-drawn visuals and section navigation were added with Claude Code.
